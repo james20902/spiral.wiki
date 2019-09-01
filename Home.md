@@ -5,7 +5,7 @@ Spiral is a fully featured robot framework designed to get teams a moving robot 
 ## Who developed it?
 Originally, [James](https://github.com/james20902)(FRC 5115) began development on spiral to make it easier for his successor to get the robot moving. A few months later [Warren](https://github.com/bluetangkid)(FRC 3793) joined the project due to sharing the same goals, but anybody is welcome to contribute their ideas by creating a pull request.
 ## What can it do?
-* Easy pathfinding using Jacis Pathfinder and a little magic(WIP)
+* Easy pathfinding using [Jaci's Pathfinder](https://github.com/JacisNonsense/Pathfinder) and a little magic(WIP)
 * Subsystems similar to a command based robot
 * Compartmentalized code to prevent a single error from killing the whole robot
 * Simple motor and subsystem initialization(in English or GUI configurator[WIP])
